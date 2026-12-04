@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="轻松投新媒体运营战略与首月执行方案精简去重版，保留品牌定位、内容战略、四个平台差异化策略和首月30天发布计划。" name="description"/>
+<title>轻松投新媒体运营战略与首月执行方案｜精简去重版</title>
+<style>
+:root {
+  --navy:#17385f; --blue:#2d75bd; --sky:#eaf3fb; --teal:#238f87;
+  --ink:#25364a; --muted:#6c7b8c; --line:#e1e9f1; --paper:#ffffff;
+  --bg:#f3f6fa; --shadow:0 10px 30px rgba(24,54,88,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif;font-size:15px;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1440px;margin:0 auto;min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;overflow:auto;background:#102c4d;color:#dce8f5;padding:28px 18px 24px}
+.brand{font-size:14px;letter-spacing:.12em;color:#9eb8d3;font-weight:700;margin:0 12px 8px}
+.sidebar-title{font-size:18px;font-weight:700;color:#fff;margin:0 12px 24px;line-height:1.5}
+.toc-label{font-size:11px;letter-spacing:.16em;color:#89a8c8;margin:22px 12px 10px}
+.toc a{display:block;padding:7px 12px;border-radius:8px;font-size:12px;line-height:1.55;color:#c5d5e6;margin:2px 0}
+.toc a:hover{background:rgba(255,255,255,.1);color:#fff}
+.toc .toc-sub{padding-left:24px;font-size:11px;color:#a8bfd7}
+.main{min-width:0;padding:36px clamp(20px,4vw,62px) 72px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#14365c 0%,#235f96 62%,#2c8b9a 100%);border-radius:24px;padding:44px 48px;color:#fff;box-shadow:var(--shadow);margin-bottom:28px}
+.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-95px;top:-145px;box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025)}
+.hero-brand{font-size:14px;letter-spacing:.22em;color:#c4d9ed;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.25;letter-spacing:.01em;margin:0 0 14px;color:#fff}
+.hero-sub{font-size:14px;color:#d7e7f5;margin:0 0 24px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;position:relative;z-index:1}
+.hero-meta span{border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;font-size:12px;color:#eff7ff}
+.content-shell{background:var(--paper);border:1px solid #e9eef4;border-radius:20px;padding:34px clamp(20px,3.6vw,48px);box-shadow:var(--shadow)}
+.section-heading{font-size:24px;line-height:1.4;color:var(--navy);margin:38px 0 18px;padding:0 0 12px;border-bottom:1px solid var(--line);position:relative}
+.section-heading:first-child{margin-top:0}
+.section-heading:after{content:"";position:absolute;left:0;bottom:-1px;width:54px;height:3px;background:var(--teal);border-radius:4px}
+.subheading{font-size:18px;color:#245b8c;margin:25px 0 12px;line-height:1.5}
+h4{font-size:16px;color:#34516d;margin:20px 0 8px}
+.body-copy{margin:8px 0 12px;color:#405166;font-size:14px;line-height:1.85;white-space:normal}
+.body-copy strong{color:#1d3f64}
+.list-copy{padding-left:4px}
+.lead-copy{background:#f2f7fc;border-left:3px solid var(--blue);padding:10px 14px;border-radius:0 9px 9px 0;color:#284b6d}
+.callout{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(110deg,#f0f6fc,#f6fafc);border:1px solid #e0ebf5;border-radius:13px;padding:17px 20px;margin:16px 0 22px;color:#36516d;font-size:14px;line-height:1.8}
+.callout-mark{width:5px;min-width:5px;align-self:stretch;border-radius:5px;background:var(--teal)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 22px}
+.feature-card{background:#f7fafd;border:1px solid #e4edf5;border-radius:13px;padding:15px 16px;min-height:90px}
+.feature-kicker{font-size:13px;font-weight:700;color:#1e5b91;margin-bottom:5px}
+.feature-text{font-size:12px;color:#68798a;line-height:1.6}
+.table-scroll{width:100%;overflow-x:auto;margin:16px 0 24px;border:1px solid var(--line);border-radius:13px}
+.data-table{width:100%;border-collapse:separate;border-spacing:0;min-width:620px;font-size:12.5px;line-height:1.7;background:#fff}
+.data-table th{background:#173b63;color:#fff;text-align:left;font-weight:700;padding:12px 13px;white-space:nowrap;border-right:1px solid rgba(255,255,255,.12)}
+.data-table td{padding:11px 13px;vertical-align:top;border-bottom:1px solid #e8eef4;border-right:1px solid #edf1f5;color:#42546a}
+.data-table tr:nth-child(even) td{background:#f7fafd}
+.data-table tr:last-child td{border-bottom:0}
+.data-table td:first-child{font-weight:600;color:#294c70;white-space:nowrap}
+.schedule-table{min-width:900px}
+.schedule-table td:nth-child(3){font-weight:700;color:#234e78;min-width:220px}
+.schedule-table td:nth-child(4){min-width:360px}
+.platform-tag{display:inline-block;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700;white-space:nowrap}
+.platform-douyin{background:#fceced;color:#b94754}
+.platform-video{background:#eaf4ff;color:#2b6fb2}
+.platform-red{background:#fff1e8;color:#bb6c31}
+.platform-wechat{background:#eaf6ef;color:#34805a}
+.platform-internal{background:#f0eff8;color:#6b5b9a}
+.footer{text-align:center;color:#8a98a8;font-size:11px;padding:26px 0 0}
+@media(max-width:900px){
+ .layout{grid-template-columns:1fr}
+ .sidebar{position:relative;height:auto;padding:16px 18px}
+ .sidebar-title{margin-bottom:12px}
+ .toc{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}
+ .toc-label{display:none}
+ .toc a,.toc .toc-sub{white-space:nowrap;padding:7px 10px;background:rgba(255,255,255,.06);font-size:11px}
+ .main{padding:18px 14px 40px}
+ .hero{padding:30px 24px;border-radius:18px}
+ .content-shell{padding:24px 18px;border-radius:16px}
+ .section-heading{font-size:21px}
+}
+@media print{
+ body{background:#fff;font-size:11pt}
+ .layout{display:block;max-width:none}
+ .sidebar{display:none}
+ .main{padding:0}
+ .hero{border-radius:0;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .content-shell{box-shadow:none;border:0;padding:18px 0}
+ .table-scroll{overflow:visible;border-radius:0}
+ .data-table{min-width:0;font-size:8.5pt}
+ .data-table th{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .schedule-table{min-width:0}
+ .section-heading{break-after:avoid}
+ .data-table tr{break-inside:avoid}
+ a{text-decoration:none}
+}
+
+/* ===== 阅读体验升级：字号、章节层级与信息重点 ===== */
+body {
+  font-size: 17px;
+  line-height: 1.92;
+  letter-spacing: .01em;
+}
+.sidebar { padding: 32px 20px 28px; }
+.sidebar-title { font-size: 20px; line-height: 1.55; }
+.toc-label { font-size: 12px; }
+.toc a { font-size: 13.5px; line-height: 1.7; padding: 9px 12px; }
+.toc .toc-sub { font-size: 12.5px; padding-left: 25px; }
+
+.main { padding-top: 42px; }
+.hero { padding: 54px 56px; margin-bottom: 34px; }
+.hero-brand { font-size: 15px; margin-bottom: 22px; }
+.hero h1 { font-size: clamp(38px, 4.6vw, 54px); line-height: 1.24; }
+.hero-sub { font-size: 17px; line-height: 1.8; }
+.hero-meta span { font-size: 13px; padding: 8px 14px; }
+
+.content-shell { padding: 44px clamp(24px, 4vw, 58px); }
+.section-heading {
+  font-size: 29px;
+  line-height: 1.45;
+  margin: 54px 0 24px;
+  padding: 17px 22px 17px 24px;
+  border: 0;
+  border-left: 5px solid var(--teal);
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(100deg, #eef5fb 0%, #f8fbfe 72%, #ffffff 100%);
+  box-shadow: inset 0 -1px 0 #e6eef5;
+}
+.section-heading:first-child { margin-top: 0; }
+.section-heading:after { display: none; }
+
+.subheading {
+  font-size: 21px;
+  line-height: 1.55;
+  margin: 34px 0 15px;
+  padding: 0 0 0 15px;
+  border-left: 3px solid #7ba9d0;
+  color: #1f5688;
+}
+h4 { font-size: 18px; line-height: 1.55; margin: 25px 0 10px; }
+
+.body-copy {
+  font-size: 16px;
+  line-height: 1.95;
+  margin: 12px 0 16px;
+  color: #3c4f64;
+}
+.list-copy { padding-left: 7px; margin-top: 9px; margin-bottom: 10px; }
+.lead-copy {
+  padding: 14px 18px;
+  margin: 18px 0;
+  border-left-width: 4px;
+  font-size: 16px;
+  background: linear-gradient(100deg, #eef5fc, #f8fbfe);
+}
+.callout {
+  padding: 22px 25px;
+  margin: 22px 0 28px;
+  font-size: 16px;
+  line-height: 1.95;
+  border-radius: 15px;
+}
+.callout-mark { width: 6px; min-width: 6px; }
+
+.feature-grid { gap: 15px; margin: 22px 0 28px; }
+.feature-card {
+  padding: 19px 20px;
+  min-height: 112px;
+  border-radius: 15px;
+  box-shadow: 0 5px 16px rgba(24,54,88,.035);
+}
+.feature-kicker { font-size: 15px; margin-bottom: 8px; }
+.feature-text { font-size: 14px; line-height: 1.8; }
+
+.table-scroll {
+  margin: 20px 0 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(24,54,88,.035);
+}
+.data-table {
+  font-size: 14px;
+  line-height: 1.85;
+}
+.data-table th {
+  font-size: 14px;
+  padding: 15px 16px;
+}
+.data-table td {
+  padding: 14px 16px;
+}
+.schedule-table { min-width: 1040px; }
+.schedule-table td:nth-child(3) { min-width: 260px; font-size: 14.5px; }
+.schedule-table td:nth-child(4) { min-width: 420px; }
+.platform-tag { font-size: 12.5px; padding: 5px 11px; }
+
+.week-heading {
+  margin-top: 42px;
+  padding: 18px 22px;
+  border: 1px solid #dce9f4;
+  border-left: 5px solid var(--blue);
+  border-radius: 14px;
+  background: linear-gradient(105deg, #edf5fc 0%, #f8fbfe 78%);
+  color: #173f68;
+  font-size: 23px;
+  box-shadow: 0 5px 16px rgba(30,75,120,.045);
+}
+.week-heading::before {
+  display: block;
+  content: "MONTHLY CONTENT PLAN";
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: .16em;
+  color: #6c91b5;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+.schedule-table tbody tr:hover td { background: #eef5fb; }
+.footer { font-size: 12px; padding-top: 34px; }
+
+@media(max-width:900px) {
+  body { font-size: 16px; }
+  .sidebar { padding: 18px 18px; }
+  .sidebar-title { font-size: 18px; }
+  .toc a, .toc .toc-sub { font-size: 12px; }
+  .main { padding: 18px 14px 40px; }
+  .hero { padding: 34px 25px; }
+  .hero h1 { font-size: clamp(32px, 8vw, 42px); }
+  .hero-sub { font-size: 15px; }
+  .content-shell { padding: 28px 20px; }
+  .section-heading { font-size: 24px; margin-top: 42px; padding: 14px 16px; }
+  .subheading { font-size: 19px; margin-top: 28px; }
+  .body-copy, .lead-copy { font-size: 15.5px; }
+  .callout { font-size: 15px; padding: 18px; }
+  .data-table { font-size: 13px; }
+  .data-table th, .data-table td { padding: 12px 13px; }
+  .week-heading { font-size: 20px; }
+}
+@media print {
+  body { font-size: 11pt; line-height: 1.6; }
+  .section-heading { font-size: 19pt; }
+  .subheading { font-size: 15pt; }
+  .body-copy, .lead-copy, .callout { font-size: 10.5pt; }
+  .data-table { font-size: 8.5pt; }
+}
+
+
+
+/* Integrated strategy section */
+.content-shell { max-width: 1120px; margin: 0 auto; }
+.content-shell > h2.section-heading:first-of-type { margin-top: 0; }
+.data-table td { min-width: 120px; }
+.data-table td:first-child { min-width: 130px; }
+.feature-card { transition: transform .18s ease, box-shadow .18s ease; }
+.feature-card:hover { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(24,54,88,.08); }
+@media (min-width: 1100px) {
+  .main { padding-left: 48px; padding-right: 48px; }
+  .content-shell { padding-left: 54px; padding-right: 54px; }
+}
+
+/* 精简去重版补充样式 */
+.content-shell .body-copy.list-copy { margin-top: 8px; margin-bottom: 8px; }
+.content-shell h3.subheading { scroll-margin-top: 24px; }
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<div class="brand">轻松投</div>
+<div class="sidebar-title">新媒体运营战略<br/>与首月执行方案</div>
+<div class="toc-label">CONTENT GUIDE</div>
+<nav class="toc"><a class="toc-main" href="#section-1-方案总览">方案总览</a><a class="toc-sub" href="#nav-2-方案阅读逻辑">方案阅读逻辑</a><a class="toc-main" href="#section-2-一-运营背景与阶段目标">一、运营背景与阶段目标</a><a class="toc-sub" href="#section-3-首阶段运营逻辑">首阶段运营逻辑</a><a class="toc-main" href="#section-4-二-品牌定位与目标用户分析">二、品牌定位与目标用户分析</a><a class="toc-sub" href="#section-5-品牌定位-招投标行业信息与实务服务品牌">品牌定位：招投标行业信息与实务服务品牌</a><a class="toc-sub" href="#section-6-五类核心用户及其内容需求">五类核心用户及其内容需求</a><a class="toc-main" href="#section-7-三-内容战略-用户为什么愿意看">三、内容战略：用户为什么愿意看</a><a class="toc-sub" href="#section-8-五大内容支柱">五大内容支柱</a><a class="toc-sub" href="#section-9-提高点击与互动的五种内容钩子">提高点击与互动的五种内容钩子</a><a class="toc-main" href="#section-11-四-四个平台运营战略与内容分工">四、四个平台运营战略与内容分工</a><a class="toc-sub" href="#section-12-同一业务领域-不同平台采用不同选题">同一业务领域，不同平台采用不同选题</a><a class="toc-main" href="#section-14-五-首月执行条件与目标">五、首月执行条件与目标</a><a class="toc-sub" href="#section-15-首月目标">首月验证重点</a><a class="toc-main" href="#section-16-六-内容传播主线与产品认知">六、内容传播主线与产品认知</a><a class="toc-sub" href="#section-17-四周内容递进">四周内容递进</a><a class="toc-main" href="#section-18-七-产品内容表达重点">七、产品内容表达重点</a><a class="toc-sub" href="#section-19-1-招标文件解析">1. 招标文件解析</a><a class="toc-sub" href="#section-20-2-技术标大纲与正文生成">2. 技术标大纲与正文生成</a><a class="toc-sub" href="#section-21-3-响应依据关联">3. 响应依据关联</a><a class="toc-sub" href="#section-22-4-标书审查-首月重点展示">4. 标书审查（首月重点展示）</a><a class="toc-sub" href="#section-23-5-企业知识库与素材库">5. 企业知识库与素材库</a><a class="toc-main" href="#section-24-八-内容制作标准-不出镜也要有专业感">八、内容制作标准：不出镜也要有专业感</a><a class="toc-sub" href="#section-25-视频视觉形式">视频视觉形式</a><a class="toc-sub" href="#section-26-视频与图文规格">视频与图文规格</a><a class="toc-sub" href="#section-27-短视频通用结构">短视频通用结构</a><a class="toc-main" href="#section-28-九-人员分工">九、人员分工</a><a class="toc-sub" href="#section-29-主要执行人-新媒体运营负责人">主要执行人：新媒体运营负责人</a><a class="toc-sub" href="#section-30-产品人员协作-辅助配合">产品人员协作（辅助配合）</a><a class="toc-main" href="#section-31-十-四个平台首月发布安排">十、四个平台首月发布安排</a><a class="toc-main" href="#section-32-十一-首月30天逐平台差异化内容排期">十一、首月30天逐平台差异化内容排期</a><a class="toc-sub" href="#section-33-第一周-投标工作入门与项目启动">第一周｜投标工作入门与项目启动</a><a class="toc-sub" href="#section-34-第二周-标书审查与提交前风险控制">第二周｜标书审查与提交前风险控制</a><a class="toc-sub" href="#section-35-第三周-技术标结构与响应质量">第三周｜技术标结构与响应质量</a><a class="toc-sub" href="#section-36-第四周-企业资料管理与实际应用">第四周｜企业资料管理与实际应用</a><a class="toc-sub" href="#section-37-第29-30天-首月复盘与下月准备">第29～30天｜首月复盘与下月准备</a><a class="toc-main" href="#section-39-十二-首月素材库建设">十二、首月素材库建设</a><a class="toc-main" href="#section-40-十三-演示内容审核与信息保护">十三、演示内容审核与信息保护</a><a class="toc-sub" href="#section-41-1-统一演示数据">1. 统一演示数据</a><a class="toc-sub" href="#section-42-2-信息脱敏">2. 信息脱敏</a><a class="toc-sub" href="#section-43-3-宣传表达注意事项">3. 宣传表达注意事项</a><a class="toc-main" href="#section-44-十四-首月数据复盘与验收">十四、首月数据复盘与验收</a><a class="toc-sub" href="#section-45-首月运营验收清单">首月运营验收清单</a><a class="toc-sub" href="#section-46-首月执行重点">首月执行重点</a></nav>
+</aside>
+<main class="main">
+<header class="hero">
+<div class="hero-brand">轻松投</div>
+<h1>新媒体运营战略与首月执行方案</h1>
+<p class="hero-sub">1人运营  ·  配音录屏  ·  测试项目演示  ·  自然流量</p>
+<div class="hero-meta"><span>执行周期：首月（30天）</span><span>执行方式：单人负责策划、录制、剪辑、发布与复盘；产品人员按需协助核对功能和演示内容。</span></div>
+</header>
+<article class="content-shell">
+<div class="feature-grid"><article class="feature-card"><div class="feature-kicker">01</div><div class="feature-text">建立产品认知</div></article><article class="feature-card"><div class="feature-kicker">02</div><div class="feature-text">突出标书审查</div></article><article class="feature-card"><div class="feature-kicker">03</div><div class="feature-text">形成内容节奏</div></article></div><p class="body-copy">执行周期：首月（30天）</p><p class="body-copy">执行方式：单人负责策划、录制、剪辑、发布与复盘；产品人员按需协助核对功能和演示内容。</p><h2 class="section-heading" id="section-1-方案总览">方案总览</h2>
+<p class="body-copy">本方案分为“运营战略”和“首月执行”两部分：前半部分明确品牌定位、目标用户、内容方向与平台分工；后半部分把策略落实为产品认知路径、四个平台的独立内容计划、30天发布排期和数据复盘。</p>
+<aside class="callout"><div class="callout-mark"></div><div><strong>核心运营路径：</strong>用行业实务内容吸引目标用户，以真实产品演示建立产品认知，再通过评论互动和数据复盘沉淀用户需求。</div></aside>
+<h3 class="subheading" id="nav-2-方案阅读逻辑">方案阅读逻辑</h3>
+<div class="feature-grid">
+<article class="feature-card"><div class="feature-kicker">01｜明确方向</div><div class="feature-text">确定轻松投的品牌定位、目标用户，以及用户真正关心的招投标问题。</div></article>
+<article class="feature-card"><div class="feature-kicker">02｜设计内容</div><div class="feature-text">围绕行业知识、实务问题和产品能力，建立四个平台各自的内容表达方式。</div></article>
+<article class="feature-card"><div class="feature-kicker">03｜落地执行</div><div class="feature-text">按首月排期制作和发布内容，记录数据与用户反馈，形成下一阶段优化依据。</div></article>
+</div>
+
+<h2 class="section-heading" id="section-2-一-运营背景与阶段目标">一、运营背景与阶段目标</h2>
+<p class="body-copy">轻松投目前处于产品持续完善阶段。现阶段的新媒体运营不宜过早把传播重点放在单一功能或直接销售上，而应先让目标用户认识品牌、理解产品能够辅助哪些投标工作，再通过持续的行业内容建立专业认知和用户关系。</p>
+<aside class="callout"><div class="callout-mark"></div><div><strong>总体运营定位：</strong>从招投标工具平台出发，逐步建立招投标行业内容品牌。先用有价值的行业内容吸引用户，再用真实、清晰的产品演示建立认知，持续积累关注、互动和用户反馈。</div></aside>
+<div class="feature-grid">
+<article class="feature-card"><div class="feature-kicker">01 · 品牌曝光</div><div class="feature-text">让更多招投标相关人群认识轻松投，知道品牌服务的领域、解决的问题和专业方向。</div></article>
+<article class="feature-card"><div class="feature-kicker">02 · 用户积累</div><div class="feature-text">吸引目标用户关注、收藏、评论和主动提问，逐步形成稳定的行业受众。</div></article>
+<article class="feature-card"><div class="feature-kicker">03 · 产品认知</div><div class="feature-text">让用户理解招标文件解析、技术标编制、响应依据关联、标书审查等模块的实际用途。</div></article>
+</div>
+<h3 class="subheading" id="section-3-首阶段运营逻辑">首阶段运营逻辑</h3>
+<div class="feature-grid">
+<article class="feature-card"><div class="feature-kicker">行业内容吸引</div><div class="feature-text">从投标人每天遇到的问题切入，提供实用知识、清单、案例和政策信息。</div></article>
+<article class="feature-card"><div class="feature-kicker">产品演示建立认知</div><div class="feature-text">通过配音和录屏展示真实操作，不空泛罗列功能，说明功能对应的工作环节。</div></article>
+<article class="feature-card"><div class="feature-kicker">互动反馈沉淀</div><div class="feature-text">收集评论区问题和用户需求，为后续选题及产品优化提供参考。</div></article>
+</div>
+<p class="body-copy lead-copy"><strong>首月不以销售转化为核心考核。</strong>优先验证哪些内容能触达目标用户、哪些选题更容易获得收藏和互动，以及用户对哪些产品功能最感兴趣。</p>
+<h2 class="section-heading" id="section-4-二-品牌定位与目标用户分析">二、品牌定位与目标用户分析</h2>
+<h3 class="subheading" id="section-5-品牌定位-招投标行业信息与实务服务品牌">品牌定位：招投标行业信息与实务服务品牌</h3>
+<p class="body-copy">不建议现阶段将品牌限定为单一的“标书制作工具”或“招标公告网站”。产品功能仍在持续完善，品牌传播应保留一定延展空间，围绕招投标行业信息、投标实务方法和数字化辅助工具建立认知。</p>
+<aside class="callout"><div class="callout-mark"></div><div><strong>核心传播主张：</strong>帮助企业更好地发现项目机会，让投标从业者更专业地理解规则、掌握方法，并借助数字化工具提升投标工作的组织与检查效率。</div></aside>
+<h3 class="subheading" id="section-6-五类核心用户及其内容需求">五类核心用户及其内容需求</h3>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>目标用户</th><th>最关心的问题</th><th>适合提供的内容</th><th>内容切入示例</th></tr></thead>
+<tbody>
+<tr><td>企业负责人、管理者</td><td>项目机会、经营增长、投标风险和团队效率</td><td>行业趋势、项目观察、投标管理、风险控制</td><td>企业投标前，如何快速判断一个项目值不值得投入？</td></tr>
+<tr><td>销售、业务拓展人员</td><td>寻找项目、判断客户需求、跟踪招标信息</td><td>招标动态、采购需求、项目筛选和信息整理</td><td>看到招标公告后，先判断哪几个信息才能决定是否跟进？</td></tr>
+<tr><td>投标专员</td><td>读懂招标文件、编制标书、减少遗漏和错误</td><td>投标避坑、文件解析、评分点拆解、标书审查</td><td>投标文件提交前，哪些细节最容易被忽略？</td></tr>
+<tr><td>供应商</td><td>采购需求、参与条件、资质和材料准备</td><td>供应商入围、资格要求、材料准备和项目机会</td><td>企业想参与某类采购项目，应该先核对哪些资格条件？</td></tr>
+<tr><td>行业新人</td><td>理解流程、掌握术语、快速上手工作</td><td>基础知识、流程图、术语解释、实用模板</td><td>第一次接触投标工作，一份招标文件应该从哪里看起？</td></tr>
+</tbody></table></div>
+<p class="body-copy">五类用户可以共同覆盖，但不能用同一种表达方式面对所有人。同一个知识点可以从不同角色的实际利益出发切入，既扩大受众范围，也避免账号内容失焦。</p>
+<h2 class="section-heading" id="section-7-三-内容战略-用户为什么愿意看">三、内容战略：用户为什么愿意看</h2>
+<p class="body-copy">内容不应以“公司有什么功能”为起点，而应从用户正在经历的问题出发。先给用户一个值得点击、观看或收藏的理由，再自然引出方法、案例或产品辅助场景。</p>
+<h3 class="subheading" id="section-8-五大内容支柱">五大内容支柱</h3>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>内容支柱</th><th>建议资源占比</th><th>用户获得的价值</th><th>选题示例</th></tr></thead>
+<tbody>
+<tr><td>投标实操与避坑</td><td>30%</td><td>解决具体工作问题，降低遗漏和操作风险</td><td>投标文件提交前必须检查的8个细节；资格审查常见问题</td></tr>
+<tr><td>项目机会与市场观察</td><td>25%</td><td>帮助企业和业务人员发现、理解项目机会</td><td>如何判断一个项目是否适合企业参与；本周值得关注的采购需求</td></tr>
+<tr><td>真实案例与问题拆解</td><td>20%</td><td>通过具体情境理解规则、评分和常见问题</td><td>资质齐全为什么仍可能未通过资格审查；报价最低是否一定中标</td></tr>
+<tr><td>政策法规与行业资讯</td><td>15%</td><td>理解政策变化及其对企业投标工作的影响</td><td>新规对投标企业有哪些实际影响；电子投标需要注意什么</td></tr>
+<tr><td>品牌建设与产品动态</td><td>10%</td><td>认识轻松投的定位、功能和实际使用方式</td><td>轻松投产品功能地图；标书审查如何查看依据和问题明细</td></tr>
+</tbody></table></div>
+<p class="body-copy">以上比例是长期内容资源分配的初始建议，不是行业统计结论。首月需要先完成产品认知，因此产品介绍和功能演示会在前两周适当集中；后续根据各平台真实数据调整。</p>
+<h3 class="subheading" id="section-9-提高点击与互动的五种内容钩子">提高点击与互动的五种内容钩子</h3>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>表达方式</th><th>标题示例</th><th>适合内容</th></tr></thead>
+<tbody>
+<tr><td>风险型</td><td>投标文件这5个地方没检查，可能影响资格审查</td><td>审查、资格条件、签章、报价和材料核对</td></tr>
+<tr><td>疑问型</td><td>为什么企业资质齐全，还是可能无法通过审查？</td><td>规则解释、问题拆解、真实案例</td></tr>
+<tr><td>结果型</td><td>3分钟看懂一份招标公告的关键内容</td><td>文件解析、流程教程、工具演示</td></tr>
+<tr><td>反常识型</td><td>技术标写得越多，就一定越容易得分吗？</td><td>评分标准、响应质量、编制方法</td></tr>
+<tr><td>清单型</td><td>投标提交前自查清单，建议收藏</td><td>图文知识卡片、模板和实用工具</td></tr>
+</tbody></table></div>
+
+
+<aside class="callout"><div class="callout-mark"></div><div><strong>内容表达原则：</strong>先讲用户问题，再讲解决思路，最后在确实有帮助时展示轻松投的对应功能。不要把每条内容都做成产品广告。</div></aside>
+<h2 class="section-heading" id="section-11-四-四个平台运营战略与内容分工">四、四个平台运营战略与内容分工</h2>
+<p class="body-copy">四个平台对应不同的内容消费场景和用户期待。战略上先明确每个平台承担的任务，再由第十章确定首月发布频率与内容形式。</p>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>平台</th><th>战略角色</th><th>用户的内容需求</th><th>希望建立的品牌印象</th></tr></thead>
+<tbody>
+<tr><td>抖音</td><td>陌生用户发现入口</td><td>快速获得一个实用答案，理解一个具体问题</td><td>轻松投懂投标实务，能把复杂问题讲清楚</td></tr>
+<tr><td>微信视频号</td><td>专业信任与演示验证</td><td>看清真实操作过程，判断功能是否有实际用途</td><td>产品有真实应用场景，操作过程和审查依据清晰</td></tr>
+<tr><td>小红书</td><td>搜索与收藏入口</td><td>查找具体问题的答案，保存清单、模板和流程</td><td>账号持续提供可复用的投标资料与实用方法</td></tr>
+<tr><td>微信公众号</td><td>专业内容沉淀</td><td>系统理解一个规则、流程或工作方法</td><td>品牌能够持续输出有逻辑、有依据的行业内容</td></tr>
+</tbody></table></div>
+<h3 class="subheading" id="section-12-同一业务领域-不同平台采用不同选题">同一业务领域，不同平台采用不同选题</h3>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th>平台</th><th>示例选题</th><th>用户得到的内容价值</th></tr></thead>
+<tbody>
+<tr><td>抖音</td><td>招标文件中这3类条款，投标前一定要先找出来</td><td>快速掌握阅读重点</td></tr>
+<tr><td>视频号</td><td>录屏演示：如何在轻松投中解析招标文件并定位关键信息</td><td>看懂实际操作过程</td></tr>
+<tr><td>小红书</td><td>招标文件阅读笔记模板：项目概况、时间节点、资格要求、评分点</td><td>获得可收藏的笔记模板</td></tr>
+<tr><td>微信公众号</td><td>招标文件阅读方法：从项目概况到资格条件、评分办法的系统梳理</td><td>获得完整的工作方法</td></tr>
+</tbody></table></div>
+
+
+<aside class="callout"><div class="callout-mark"></div><div><strong>从战略到执行：</strong>前四章明确品牌定位、目标用户、内容方向和平台分工；后续章节将这些策略落实到轻松投产品介绍、功能演示及首月逐日发布安排。</div></aside><h2 class="section-heading" id="section-14-五-首月执行条件与目标">五、首月执行条件与目标</h2><p class="body-copy">本方案按目前已确认的资源条件制定，不依赖额外拍摄团队和广告预算。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>执行条件</th><th>具体安排</th></tr></thead><tbody><tr><td>团队配置</td><td>1人主要负责选题、脚本、录屏、配音、剪辑、排版、发布、互动和复盘。</td></tr><tr><td>出镜方式</td><td>暂不真人出镜，以屏幕录制、配音、字幕、流程图和界面局部放大为主。</td></tr><tr><td>演示素材</td><td>使用测试项目和脱敏文件；演示前核对项目名称、文件名、企业信息和数据。</td></tr><tr><td>推广方式</td><td>首月不投广告，以自然流量测试内容方向、标题、开头和呈现形式。</td></tr><tr><td>产品协作</td><td>产品人员每周协助核对功能描述、操作路径、审查结果和演示数据。</td></tr></tbody></table></div><h3 class="subheading" id="section-15-首月目标">首月验证重点</h3>
+<p class="body-copy">首月重点不是单纯追求发布数量，而是验证内容方向、平台表达和产品展示是否真正触达目标用户。</p>
+<p class="body-copy list-copy">• <strong>内容方向：</strong>比较投标避坑、项目机会、案例拆解、政策资讯等主题的曝光与互动表现。</p>
+<p class="body-copy list-copy">• <strong>平台表达：</strong>观察四个平台分别适合的内容形式，判断哪些选题值得持续投入。</p>
+<p class="body-copy list-copy">• <strong>产品理解：</strong>通过录屏演示，验证用户是否能理解招标文件解析、技术标编制和标书审查的实际用途。</p>
+<p class="body-copy list-copy">• <strong>用户反馈：</strong>整理评论、收藏、咨询和主动提问中的高频问题，形成下月选题与产品反馈清单。</p>
+<h2 class="section-heading" id="section-16-六-内容传播主线与产品认知">六、内容传播主线与产品认知</h2><p class="body-copy">内容推进顺序不宜把产品功能交叉穿插。先建立整体认知，再突出最容易被看懂、最能体现实际工作价值的审查模块，随后介绍编制环节，最后回到完整工作流程。</p><div class="feature-grid"><article class="feature-card"><div class="feature-kicker">解析</div><div class="feature-text">提取项目要求 保留原文位置</div></article><article class="feature-card"><div class="feature-kicker">大纲</div><div class="feature-text">生成多级章节 支持人工调整</div></article><article class="feature-card"><div class="feature-kicker">依据关联</div><div class="feature-text">关联要求、规范 和参考资料</div></article><article class="feature-card"><div class="feature-kicker">正文生成</div><div class="feature-text">辅助生成章节内容 结合资料完善</div></article><article class="feature-card"><div class="feature-kicker">标书审查</div><div class="feature-text">查看审查结果 核对依据与建议</div></article></div><h3 class="subheading" id="section-17-四周内容递进">四周内容递进</h3><p class="body-copy"><strong>第一周｜认识产品  轻松投是什么？：</strong>介绍产品定位、整体工作流程和主要功能，让用户先建立基本认知。</p><p class="body-copy"><strong>第二周｜聚焦标书审查  标书为什么需要审查？：</strong>展示资格要求、评分及要求、无效标及废标、其他需要响应、质量与共性问题等审查内容，并演示审查报告。</p><p class="body-copy"><strong>第三周｜深入编制能力  AI如何辅助编制标书？：</strong>介绍招标文件解析、技术标大纲生成、响应依据关联和技术标正文生成。</p><p class="body-copy"><strong>第四周｜完整工作场景  从单项功能到工作流程：</strong>把前面展示的功能串联起来，通过完整演示、用户问题和使用建议加深理解。</p><h2 class="section-heading" id="section-18-七-产品内容表达重点">七、产品内容表达重点</h2><h3 class="subheading" id="section-19-1-招标文件解析">1. 招标文件解析</h3><p class="body-copy">表达重点：从原始招标文件中提取项目名称、采购包、分标信息、预算、工期、技术要求和评分要求等信息，并展示原文位置。</p><p class="body-copy list-copy"><strong>• </strong>用户价值表达：帮助用户先整理招标文件中的关键信息，便于后续编制和核对。</p><p class="body-copy list-copy"><strong>• </strong>录屏画面：上传文件 → 解析结果 → 关键字段 → 原文位置。</p><h3 class="subheading" id="section-20-2-技术标大纲与正文生成">2. 技术标大纲与正文生成</h3><p class="body-copy">表达重点：根据采购文件生成多级章节大纲，展示章节权重和预计字数，并支持人工调整、插入和删除；后续可结合章节要求和参考资料辅助生成正文。</p><p class="body-copy list-copy"><strong>• </strong>用户价值表达：先梳理技术标结构，再逐章展开，减少从空白文档开始搭建结构的工作。</p><p class="body-copy list-copy"><strong>• </strong>录屏画面：大纲生成 → 章节层级 → 权重/预计字数 → 人工调整。</p><h3 class="subheading" id="section-21-3-响应依据关联">3. 响应依据关联</h3><p class="body-copy">表达重点：章节内容可以关联原始招标要求、技术规范和参考资料，让用户看到章节需要回应什么、依据来自哪里。</p><p class="body-copy list-copy"><strong>• </strong>用户价值表达：帮助检查技术标内容与招标要求之间的对应关系。</p><p class="body-copy list-copy"><strong>• </strong>录屏画面：招标要求 → 技术规范/参考资料 → 对应章节。</p><h3 class="subheading" id="section-22-4-标书审查-首月重点展示">4. 标书审查（首月重点展示）</h3><p class="body-copy">表达重点：根据招标文件生成审查项，再对照标书文件核对相关内容；审查报告展示整体统计、问题明细、招标要求原文、标书响应内容、证据和整改建议。</p><p class="body-copy list-copy"><strong>• </strong>资格要求项：展示企业资质、人员、资格证明等要求对应的核查内容。</p><p class="body-copy list-copy"><strong>• </strong>评分及要求项：展示商务、技术评分要求及相应支撑材料的核对内容。</p><p class="body-copy list-copy"><strong>• </strong>无效标及废标项：展示可能影响投标有效性的要求和风险提示。</p><p class="body-copy list-copy"><strong>• </strong>其他需要响应项：展示报价方式、格式、提交内容等需要响应的事项。</p><p class="body-copy list-copy"><strong>• </strong>质量与共性问题：展示文件内容质量、共性错误等提示。</p><aside class="callout"><div class="callout-mark"></div><div>审查功能的表达方式<br/>不要只说“AI能审查标书”。要让用户看到：系统依据什么检查、标书实际写了什么、问题在哪里、建议如何处理，以及如何回到原文核对。审查结果属于辅助提示，重要内容仍需人工确认。</div></aside><h3 class="subheading" id="section-23-5-企业知识库与素材库">5. 企业知识库与素材库</h3><p class="body-copy">表达重点：管理团队资料、项目文件、公司资质、业绩文件和图片，为企业资料沉淀与复用提供基础。</p><p class="body-copy list-copy"><strong>• </strong>用户价值表达：减少反复查找和整理企业资料的重复工作。</p><p class="body-copy list-copy"><strong>• </strong>录屏画面：资料分类、文件列表、资料检索或管理界面。</p><h2 class="section-heading" id="section-24-八-内容制作标准-不出镜也要有专业感">八、内容制作标准：不出镜也要有专业感</h2><h3 class="subheading" id="section-25-视频视觉形式">视频视觉形式</h3><p class="body-copy"><strong>产品操作录屏（约60%～70%）：</strong>录制真实操作；关键区域放大；鼠标操作清楚；重要字段用框线、箭头和字幕标注。</p><p class="body-copy"><strong>知识讲解动画（约20%～30%）：</strong>用流程图、清单、关键词解释和风险提示补充背景知识。</p><p class="body-copy"><strong>标题与总结画面（约10%）：</strong>开头提出具体问题，中间总结重点，结尾统一账号品牌标识。</p><h3 class="subheading" id="section-26-视频与图文规格">视频与图文规格</h3><div class="table-scroll"><table class="data-table"><thead><tr><th>项目</th><th>建议规格</th></tr></thead><tbody><tr><td>抖音 / 视频号</td><td>竖屏9:16；常规45～60秒；完整操作演示60～120秒。</td></tr><tr><td>小红书</td><td>3:4封面；正文6～9页；标题围绕用户真实问题。</td></tr><tr><td>微信公众号</td><td>蓝白视觉风格；插入真实产品截图；文章围绕一个明确主题展开。</td></tr><tr><td>配音与字幕</td><td>优先使用自然、清晰的真人配音；重点词突出，避免整屏密集文字。</td></tr><tr><td>产品录屏</td><td>桌面横向界面分区域录制并放大重点，不要缩小整页塞进竖屏。</td></tr></tbody></table></div><h3 class="subheading" id="section-27-短视频通用结构">短视频通用结构</h3><p class="body-copy list-copy"><strong>01  </strong>0～3秒：用问题或反常识观点吸引注意。</p><p class="body-copy list-copy"><strong>02  </strong>3～10秒：解释用户为什么会遇到这个问题。</p><p class="body-copy list-copy"><strong>03  </strong>10～35秒：用知识讲解或产品录屏给出具体信息。</p><p class="body-copy list-copy"><strong>04  </strong>35～50秒：总结关键步骤或注意事项。</p><p class="body-copy list-copy"><strong>05  </strong>最后几秒：引导用户留言提出实际问题，不强行推销。</p><aside class="callout"><div class="callout-mark"></div><div>横屏产品界面的处理<br/>轻松投网站主要是桌面端横向界面。录制竖屏视频时，建议采用“局部录屏 + 重点放大 + 旁白说明”，让关键文字可读，避免观众看不清界面。</div></aside><h2 class="section-heading" id="section-28-九-人员分工">九、人员分工</h2><h3 class="subheading" id="section-29-主要执行人-新媒体运营负责人">主要执行人：新媒体运营负责人</h3><p class="body-copy list-copy"><strong>• </strong>选题策划：收集投标人痛点，确定每周主题和平台表达方式。</p><p class="body-copy list-copy"><strong>• </strong>脚本撰写：编写短视频配音稿、小红书文案和公众号文章。</p><p class="body-copy list-copy"><strong>• </strong>产品录制：使用测试项目和脱敏文件录制网站操作。</p><p class="body-copy list-copy"><strong>• </strong>内容制作：完成配音、剪辑、字幕、封面、图文排版和文章配图。</p><p class="body-copy list-copy"><strong>• </strong>平台运营：负责四个平台的发布、评论回复和用户问题收集。</p><p class="body-copy list-copy"><strong>• </strong>数据分析：每周记录播放、阅读、完播、收藏、转发、评论、主页访问和新增关注等数据。</p><h3 class="subheading" id="section-30-产品人员协作-辅助配合">产品人员协作（辅助配合）</h3><p class="body-copy list-copy"><strong>• </strong>每周安排一次15～30分钟功能核对。</p><p class="body-copy list-copy"><strong>• </strong>确认录屏路径与当前实际功能一致。</p><p class="body-copy list-copy"><strong>• </strong>核对审查规则、审查结果和AI建议的表达是否准确。</p><p class="body-copy list-copy"><strong>• </strong>对尚未确认的产品能力不作宣传承诺。</p><aside class="callout"><div class="callout-mark"></div><div>素材复用，不等于内容复制。一次集中录制可以积累产品界面素材，但四个平台要分别确定选题、脚本、标题和呈现方式；同一素材只有在表达目标不同、观众获得的信息不同的情况下才可再次使用。</div></aside><h2 class="section-heading" id="section-31-十-四个平台首月发布安排">十、四个平台首月发布安排</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>平台</th><th>发布频率</th><th>独立内容定位</th><th>内容主题与呈现</th></tr></thead><tbody><tr><td>抖音</td><td>每周3条，共12条</td><td>短视频触达、痛点切入</td><td>投标常见问题、容易忽略的细节、快速知识点；45～60秒，开头直接给问题或结论。</td></tr><tr><td>微信视频号</td><td>每周2条，共8条</td><td>专业演示、建立信任</td><td>产品功能操作、完整流程录屏、报告逐项讲解；60～120秒，突出真实操作和依据。</td></tr><tr><td>小红书</td><td>每周3篇，共12篇</td><td>搜索、收藏、实用资料</td><td>清单、模板、流程图、检查表、资料归档方法；3:4封面，6～9页图文。</td></tr><tr><td>微信公众号</td><td>每周1篇，共4篇</td><td>系统知识、深度沉淀</td><td>完整工作方法、实务指南、专题分析；约1500～2500字，配流程图和产品截图。</td></tr></tbody></table></div><h2 class="section-heading" id="section-32-十一-首月30天逐平台差异化内容排期">十一、首月30天逐平台差异化内容排期</h2><p class="body-copy">以下将首月内容主线拆解为具体发布日期、独立选题标题和制作要求。每项内容均按对应平台的用户需求设计，避免同一内容简单换封面后重复发布。</p><p class="body-copy"><strong>统一发布节奏：周一抖音；周二视频号+小红书；周三抖音；周四视频号+小红书；周五抖音；周六小红书；周日公众号。可提前批量制作并定时发布，不要求当天完成当天制作。</strong></p><h3 class="subheading" id="section-33-第一周-投标工作入门与项目启动">第一周｜投标工作入门与项目启动</h3><p class="body-copy lead-copy">本周目标：让目标用户从日常工作问题认识轻松投和投标项目启动的基本方法。</p><div class="table-scroll"><table class="data-table schedule-table"><thead><tr><th>发布时间</th><th>平台</th><th>独立选题标题</th><th>内容呈现与制作重点</th></tr></thead><tbody><tr><td>周一</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>做一份标书，最耗时间的到底是哪一步？</td><td>45～60秒。用阅读招标文件、整理资料、编写技术标、提交前检查等场景切入，结尾提出后续内容方向。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-video">视频号</span></td><td>轻松投产品功能地图：不同模块分别对应投标工作的哪些环节？</td><td>60～90秒。用界面录屏介绍招标文件解析、技术标生成、标书审查、知识库与素材库各自的位置，不做快闪式功能罗列。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-red">小红书</span></td><td>投标项目启动资料清单：项目开始前要准备哪些文件？</td><td>6～8页清单图文，按招标文件、企业资质、人员材料、项目业绩、技术资料分类，突出可收藏性。</td></tr><tr><td>周三</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>招标文件别从第一页顺着读：先定位这三类关键条款</td><td>45～60秒。讲资格条件、评分办法、否决投标条款分别为什么要优先定位。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-video">视频号</span></td><td>招标文件解析操作演示：从上传文件到查看原文位置</td><td>90～120秒。录制实际上传、解析结果、关键字段和原文定位；只展示测试项目。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-red">小红书</span></td><td>招标文件阅读笔记模板：项目概况、时间节点、资格要求、评分点</td><td>制作一套可照着记录的笔记版式，展示每一栏应填写什么，不重复视频号操作演示。</td></tr><tr><td>周五</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>标书资料一多就乱？文件夹分类先做好这三层</td><td>45～60秒。用企业资料、项目资料、投标成果三个层级讲清楚归档思路。</td></tr><tr><td>周六</td><td><span class="platform-tag platform-red">小红书</span></td><td>投标项目倒排时间表：从投标截止时间反推工作节点</td><td>用时间轴展示文件阅读、资料收集、技术标编制、内部审核和最终提交等节点。</td></tr><tr><td>周日</td><td><span class="platform-tag platform-wechat">微信公众号</span></td><td>投标项目启动阶段的资料整理与招标文件阅读方法</td><td>约1500～2000字。系统说明项目启动、资料盘点、招标文件阅读顺序、关键信息记录和团队分工。</td></tr></tbody></table></div><p class="body-copy lead-copy">执行提醒：本周四个平台的选题、标题和内容结构相互区分；可以使用同一测试项目的脱敏素材作为拍摄素材，但不重复讲同一个知识点。</p><h3 class="subheading" id="section-34-第二周-标书审查与提交前风险控制">第二周｜标书审查与提交前风险控制</h3><p class="body-copy lead-copy">本周目标：把审查内容讲具体，突出检查依据、响应内容和人工复核。</p><div class="table-scroll"><table class="data-table schedule-table"><thead><tr><th>发布时间</th><th>平台</th><th>独立选题标题</th><th>内容呈现与制作重点</th></tr></thead><tbody><tr><td>周一</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>无效标风险别只看标题：否决条款要重点看什么？</td><td>45～60秒。讲否决条件、资格要求和实质性响应等阅读重点，不作“保证不废标”承诺。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-video">视频号</span></td><td>轻松投标书审查完整录屏：从上传文件到生成审查报告</td><td>90～120秒。展示审查入口、上传招标文件和标书、审查项生成、报告查看的完整操作。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-red">小红书</span></td><td>投标文件提交前自查清单：资格、报价、签章、响应内容</td><td>6～9页清单，逐类列出人工核对项目，定位为提交前自查资料。</td></tr><tr><td>周三</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>审查报告里的高风险和待补充，应该先看哪里？</td><td>45～60秒。解释先看问题描述、招标要求原文、标书响应内容和修复建议，再回原文核对。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-video">视频号</span></td><td>审查明细逐项讲解：要求原文、响应内容、建议如何核对</td><td>90～120秒。放大一条脱敏审查记录，展示依据、响应、问题和建议之间的关系。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-red">小红书</span></td><td>资格审查材料整理表：企业、人员、业绩分别核对什么？</td><td>制作分类表格型图文，强调具体项目以招标文件要求为准。</td></tr><tr><td>周五</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>标书审查不只是找错：为什么一定要核对招标要求原文？</td><td>45～60秒。用一个脱敏示例说明只看AI结论不够，必须回到原文判断。</td></tr><tr><td>周六</td><td><span class="platform-tag platform-red">小红书</span></td><td>招标要求—投标响应对照表：逐条检查有没有漏项</td><td>用左右对照版式展示“招标要求、投标响应、证明材料、人工核对结果”四列。</td></tr><tr><td>周日</td><td><span class="platform-tag platform-wechat">微信公众号</span></td><td>投标文件提交前审查流程：从资格条件到响应完整性</td><td>约1800～2500字。系统梳理资格、评分、否决条款、其他响应事项、质量检查和人工复核。</td></tr></tbody></table></div><p class="body-copy lead-copy">执行提醒：本周四个平台的选题、标题和内容结构相互区分；可以使用同一测试项目的脱敏素材作为拍摄素材，但不重复讲同一个知识点。</p><h3 class="subheading" id="section-35-第三周-技术标结构与响应质量">第三周｜技术标结构与响应质量</h3><p class="body-copy lead-copy">本周目标：围绕技术标目录、评分点拆解和响应依据，体现编制方法而非单纯功能宣传。</p><div class="table-scroll"><table class="data-table schedule-table"><thead><tr><th>发布时间</th><th>平台</th><th>独立选题标题</th><th>内容呈现与制作重点</th></tr></thead><tbody><tr><td>周一</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>技术标目录越长越好吗？先检查评分点有没有覆盖</td><td>45～60秒。用“目录长度不等于响应完整”切入，说明目录要对应招标要求和评分点。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-video">视频号</span></td><td>技术标大纲生成与调整：从章节层级到预计字数</td><td>90～120秒。展示大纲生成、多级章节、章节权重和预计字数，以及人工调整过程。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-red">小红书</span></td><td>技术标目录拆解示例：一级、二级、三级章节怎么安排</td><td>用结构树示意章节层级，说明目录要围绕项目需求组织，不提供通用套用承诺。</td></tr><tr><td>周三</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>把评分标准拆成技术标章节，先做这一步</td><td>45～60秒。示范先提取评分点，再拆成响应章节和支撑材料的思路。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-video">视频号</span></td><td>响应依据关联实操：招标要求如何对应到技术章节</td><td>90～120秒。展示招标要求、技术规范或参考资料与章节内容之间的关联操作。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-red">小红书</span></td><td>评分点—响应章节—支撑材料对应表</td><td>制作三栏对应模板，帮助用户检查每个评分点是否有章节响应和材料支撑。</td></tr><tr><td>周五</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>技术方案写得很满，为什么还可能没有回应到点上？</td><td>45～60秒。讲清楚“内容很多”和“逐条响应”不是一回事，提醒对照原始要求核查。</td></tr><tr><td>周六</td><td><span class="platform-tag platform-red">小红书</span></td><td>技术标正文提交前核对清单：要求、参数、证明材料</td><td>整理成可收藏核对清单，覆盖章节响应、技术参数、证明材料和事实准确性。</td></tr><tr><td>周日</td><td><span class="platform-tag platform-wechat">微信公众号</span></td><td>技术标编制方法：从评分点拆解到章节响应</td><td>约1800～2500字。讲解评分点提取、目录规划、响应依据、正文编制和人工校验的工作步骤。</td></tr></tbody></table></div><p class="body-copy lead-copy">执行提醒：本周四个平台的选题、标题和内容结构相互区分；可以使用同一测试项目的脱敏素材作为拍摄素材，但不重复讲同一个知识点。</p><h3 class="subheading" id="section-36-第四周-企业资料管理与实际应用">第四周｜企业资料管理与实际应用</h3><p class="body-copy lead-copy">本周目标：从单项功能转向企业资料沉淀、人工校验和团队复盘。</p><div class="table-scroll"><table class="data-table schedule-table"><thead><tr><th>发布时间</th><th>平台</th><th>独立选题标题</th><th>内容呈现与制作重点</th></tr></thead><tbody><tr><td>周一</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>投标资料别等截止前一天才整理：最容易出问题的是哪几类？</td><td>45～60秒。讲企业资质、人员证明、项目业绩和技术资料提前归档的重要性。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-video">视频号</span></td><td>企业知识库与素材库管理演示：资料如何分类与查找</td><td>90～120秒。用脱敏资料演示企业资质、项目文件、业绩和图片等资料的管理界面。</td></tr><tr><td>周二</td><td><span class="platform-tag platform-red">小红书</span></td><td>企业投标资料归档目录模板：资质、业绩、人员、项目</td><td>提供文件夹层级和命名建议，方便企业照着建立资料目录。</td></tr><tr><td>周三</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>AI生成技术方案后，哪些内容必须由人工核实？</td><td>45～60秒。强调企业信息、人员信息、项目业绩、技术参数和承诺内容必须核对真实情况。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-video">视频号</span></td><td>同一测试项目全流程串讲：解析、编制、审查如何衔接</td><td>90～120秒。用同一个脱敏项目串联文件解析、技术标大纲、响应依据和审查报告。</td></tr><tr><td>周四</td><td><span class="platform-tag platform-red">小红书</span></td><td>AI辅助标书人工核验清单：企业信息、参数、业绩、承诺</td><td>用逐项勾选式图文，强调AI辅助不替代投标人最终确认。</td></tr><tr><td>周五</td><td><span class="platform-tag platform-douyin">抖音</span></td><td>投标工作不要只顾提交：项目结束后还应该复盘什么？</td><td>45～60秒。讲资料缺口、响应遗漏、协作问题和下次改进动作。</td></tr><tr><td>周六</td><td><span class="platform-tag platform-red">小红书</span></td><td>投标项目复盘表：问题、原因、修正动作、负责人</td><td>提供复盘表格模板，帮助团队沉淀下一次可执行的改进事项。</td></tr><tr><td>周日</td><td><span class="platform-tag platform-wechat">微信公众号</span></td><td>企业投标资料沉淀与知识复用：从单项目文件到企业资料库</td><td>约1800～2500字。讨论企业资料分类、版本管理、项目归档和知识复用方法。</td></tr></tbody></table></div><p class="body-copy lead-copy">执行提醒：本周四个平台的选题、标题和内容结构相互区分；可以使用同一测试项目的脱敏素材作为拍摄素材，但不重复讲同一个知识点。</p><h3 class="subheading" id="section-37-第29-30天-首月复盘与下月准备">第29～30天｜首月复盘与下月准备</h3><div class="table-scroll"><table class="data-table schedule-table"><thead><tr><th>发布时间</th><th>平台</th><th>独立选题标题</th><th>内容呈现与制作重点</th></tr></thead><tbody><tr><td>第29天</td><td><span class="platform-tag platform-internal">内部工作</span></td><td>首月数据汇总</td><td>统计各平台播放/阅读、完播、收藏、转发、评论、主页访问和新增关注；按平台分别判断有效选题。</td></tr><tr><td>第30天</td><td><span class="platform-tag platform-internal">内部工作</span></td><td>第二个月选题与排期</td><td>分别为四个平台建立下月选题池；保留有效内容类型，避免四个平台继续重复同一选题。</td></tr></tbody></table></div><h2 class="section-heading" id="section-39-十二-首月素材库建设">十二、首月素材库建设</h2><p class="body-copy">建议在电脑上建立统一运营文件夹，所有原始素材、成片和发布文案按功能与日期归档，避免重复录制和文件丢失。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>文件夹</th><th>建议存放内容</th></tr></thead><tbody><tr><td>01 产品界面截图</td><td>首页、解析、技术标大纲、正文生成、标书审查、知识库、素材库。</td></tr><tr><td>02 产品录屏素材</td><td>按功能保存原始录屏；保留无字幕原片，便于后续重新剪辑。</td></tr><tr><td>03 配音与视频</td><td>脚本、原始配音、剪辑工程、最终视频和封面。</td></tr><tr><td>04 小红书图文</td><td>封面模板、正文模板、图标、流程图和发布文案。</td></tr><tr><td>05 公众号文章</td><td>文章初稿、配图、最终发布版本和可复用段落。</td></tr><tr><td>06 数据与用户反馈</td><td>每周数据、评论问题、用户建议和下月选题。</td></tr></tbody></table></div><h2 class="section-heading" id="section-40-十三-演示内容审核与信息保护">十三、演示内容审核与信息保护</h2><h3 class="subheading" id="section-41-1-统一演示数据">1. 统一演示数据</h3><p class="body-copy">目前提供的审查界面截图中，出现过不同审查项总数（例如一处显示43项，另一处报告显示38项）的情况。正式制作宣传视频前，应使用同一份测试招标文件和同一份测试标书，重新完成整个操作流程，确保审查项总数、分类数量和报告数据相互对应。</p><p class="body-copy list-copy"><strong>• </strong>统一测试招标文件和测试标书，记录演示任务名称。</p><p class="body-copy list-copy"><strong>• </strong>录制前确认文件上传成功、内容完整，避免使用空文件或不完整文件。</p><p class="body-copy list-copy"><strong>• </strong>确认审查项总数与各分类数量一致。</p><p class="body-copy list-copy"><strong>• </strong>确认审查报告中的问题明细、原文依据和建议与演示文件对应。</p><p class="body-copy list-copy"><strong>• </strong>若不同任务结果不同，必须分开录制和说明，不混用截图。</p><h3 class="subheading" id="section-42-2-信息脱敏">2. 信息脱敏</h3><p class="body-copy list-copy"><strong>• </strong>检查企业名称、项目名称和项目编号。</p><p class="body-copy list-copy"><strong>• </strong>检查文件名、联系人和联系方式。</p><p class="body-copy list-copy"><strong>• </strong>检查非公开采购资料、企业内部业绩和资质信息。</p><p class="body-copy list-copy"><strong>• </strong>使用脱敏测试文件，避免公开真实企业资料和商业信息。</p><h3 class="subheading" id="section-43-3-宣传表达注意事项">3. 宣传表达注意事项</h3><p class="body-copy list-copy"><strong>• </strong>不使用“保证不废标”“100%审查通过”等绝对化表述。</p><p class="body-copy list-copy"><strong>• </strong>将审查结果表述为AI辅助提示和核查建议。</p><p class="body-copy list-copy"><strong>• </strong>重要资格、报价、技术参数和响应内容仍需人工确认。</p><p class="body-copy list-copy"><strong>• </strong>政策与项目信息如用于内容制作，应核对正式来源、发布时间和适用范围。</p><h2 class="section-heading" id="section-44-十四-首月数据复盘与验收">十四、首月数据复盘与验收</h2><p class="body-copy lead-copy">首月不建议把涨粉数量或注册量作为唯一目标。先建立各平台数据基线，判断哪些主题真正吸引了招投标相关人群。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>观察层面</th><th>建议记录的指标</th><th>复盘时重点回答</th></tr></thead><tbody><tr><td>品牌曝光</td><td>播放量、阅读量、覆盖人数、主页访问量</td><td>哪些主题更容易让陌生用户停留并进入主页？</td></tr><tr><td>内容质量</td><td>完播率、阅读完成度、收藏、转发、有效评论</td><td>哪些内容真正解决了用户问题？</td></tr><tr><td>用户积累</td><td>新增关注、净增粉丝、关注转化、回访</td><td>哪些内容让用户愿意持续关注？</td></tr><tr><td>用户质量</td><td>目标用户相关评论、行业咨询、主动提问</td><td>吸引来的是否是招投标相关人群？</td></tr></tbody></table></div><h3 class="subheading" id="section-45-首月运营验收清单">首月运营验收清单</h3><p class="body-copy list-copy"><strong>□  </strong>四个平台账号基础装修完成，定位和视觉统一。</p><p class="body-copy list-copy"><strong>□  </strong>12条原创视频全部完成。</p><p class="body-copy list-copy"><strong>□  </strong>抖音12条、视频号8条发布完成。</p><p class="body-copy list-copy"><strong>□  </strong>小红书12篇图文发布完成。</p><p class="body-copy list-copy"><strong>□  </strong>微信公众号4篇文章发布完成。</p><p class="body-copy list-copy"><strong>□  </strong>产品三个核心环节均有完整操作演示。</p><p class="body-copy list-copy"><strong>□  </strong>标书审查专题内容完成。</p><p class="body-copy list-copy"><strong>□  </strong>建立统一素材库和内容模板。</p><p class="body-copy list-copy"><strong>□  </strong>每周完成一次数据复盘。</p><p class="body-copy list-copy"><strong>□  </strong>整理出首月用户高频问题与第二个月选题库。</p><aside class="callout"><div class="callout-mark"></div><div>首月最终成果<br/>首月真正要拿到的成果，不只是完成36次平台发布，而是让用户认识轻松投、让标书审查成为清晰的内容记忆点、展示招标文件解析和技术标生成能力、形成稳定的内容生产节奏，并积累真实用户问题。</div></aside><h3 class="subheading" id="section-46-首月执行重点">首月执行重点</h3><p class="body-copy"><strong>建议优先把第二周的标书审查演示做好。审查界面和报告能通过具体画面展示“依据—响应—问题—建议”的逻辑，容易让目标用户理解其用途。第一周先让用户认识轻松投，第二周再用审查功能吸引关注，随后逐步介绍编制能力和完整流程。</strong></p>
+<div class="footer">轻松投 · 新媒体运营战略与首月执行方案（精简去重版）</div>
+</article>
+</main>
+</div>
+<script>
+document.querySelectorAll('.toc a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth < 900) {
+      link.scrollIntoView({behavior:'smooth', inline:'center', block:'nearest'});
+    }
+  });
+});
+
+document.querySelectorAll('.subheading').forEach((heading) => {
+  const t = heading.textContent.trim();
+  if (/^(第一周|第二周|第三周|第四周)/.test(t)) heading.classList.add('week-heading');
+});
+
+</script>
+</body>
+</html>
